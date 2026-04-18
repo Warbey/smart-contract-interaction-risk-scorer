@@ -1,0 +1,22 @@
+{
+  "model_type": "regression",
+  "input_schema": {
+    "shape": [null, 8],
+    "dtype": "float64",
+    "feature_names": [
+      "recent_calls_24h",
+      "permission_changes_last_week",
+      "contract_age_days",
+      "total_value_locked_usd",
+      "known_vuln_score",
+      "upgradeable_proxy",
+      "holder_count",
+      "suspicious_tx_ratio"
+    ]
+  },
+  "output_schema": {
+    "risk_score": "float32"
+  },
+  "description": "Scores the risk of interacting with a smart contract before approving or calling it. Useful for safe agent tool-calling and wallet security.",
+  "tags": ["web3", "security", "smart-contract", "risk", "agent"]
+}
